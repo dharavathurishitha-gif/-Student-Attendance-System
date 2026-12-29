@@ -1,0 +1,153 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2ff;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+h1 {
+    color: #263b80;
+    margin-bottom: 10px;
+}
+
+body > p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.container {
+    background: white;
+    max-width: 1000px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000020;
+}
+
+h2 {
+    color: #263b80;
+    margin: 25px 0 20px;
+}
+
+.add-section {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+input {
+    padding: 12px;
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+input[type="date"] {
+    width: 220px;
+}
+
+button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.add-section button {
+    background: #263b80;
+    color: white;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 15px;
+    border: 1px solid #ddd;
+}
+
+th {
+    background: #263b80;
+    color: white;
+}
+
+.status-box {
+    width: 32px;
+    height: 32px;
+    font-size: 20px;
+    font-weight: bold;
+    border: 2px solid #bbb;
+    background: white;
+    border-radius: 6px;
+}
+
+.present.active {
+    background: #16a34a;
+    color: white;
+    border-color: #16a34a;
+}
+
+.absent.active {
+    background: #dc2626;
+    color: white;
+    border-color: #dc2626;
+}
+
+.delete-btn {
+    background: #dc2626;
+    color: white;
+}
+
+.dashboard {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.card {
+    background: #f1f4ff;
+    padding: 20px;
+    width: 200px;
+    border-radius: 10px;
+}
+
+.card h3 {
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.card h2 {
+    margin: 0;
+    font-size: 30px;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 12px;
+    }
+
+    th, td {
+        padding: 9px;
+    }
+
+    input {
+        width: 100%;
+    }
+}
